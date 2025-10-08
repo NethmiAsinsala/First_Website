@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Internet Technologies</title>
+    </head>
+    <body>
+        <section id="main"></section><h1>The Internet and HTML</h1>
+        <h2>How Information Travels and How Websites are Built</h2>
+
+        <nav>
+            <a href="#internet-basics">What is Internet?</a><br>
+            <a href="#internet-works">How the Internet works?</a><br>
+            <a href="#services">Services</a><br>
+            <a href="#daily-life">Internet is used in Daily Life</a><br>
+            <a href="#web-Browsers">Web Browsers</a><br>
+            <a href="#DNS">DNS</a><br>
+            <a href="#html-tags">HTML Tag Reference</a><br>
+        </nav><hr>
+      <!----------------------------------------------First Topic------------------------------------------------------------->  
+
+        <section id="internet-basics"><h2>1.What is Internet?</h2></section>
+        <p>The Internet is a global network of interconnected computers and devices that communicate with each other.
+            It allows sharing of information, communication, entertainment, business, education, and more.
+            It uses a set of rules called protocols (like TCP/IP) to transfer data. Unlike a single network, 
+            the Internet is actually a “network of networks”it connects private, public, academic, business, 
+            and government networks, making it the largest communication platform ever created.
+        </p>
+        <img src="assets/img/internet.jpg" style="margin-left:200px" width="600" height="500"><br><br>
+        <a href="#main">Main Page</a><br><hr>
+
+        <!----------------------------------------------Second Topic------------------------------------------------------------->
+
+        <section id="internet-works"><h2>2.How the Internet Works?</h2></section>
+        <ol>
+            <li><b>Client-Server Model</b></li>
+                <ul>
+                    <li>The Internet works mainly on a client-server architecture.</li>
+                    <li>Client: The device you use (phone, laptop, PC).</li>
+                    <li>Server: A powerful computer storing websites, apps, or data.</li>
+                    <li>Example: When you open www.youtube.com, your browser (client) requests data, and YouTube's servers respond with videos.</li>
+                </ul><br>
+            <li><b>Protocols (HTTP/HTTPS)</b></li>
+                <ul>
+                    <li>HTTP (HyperText Transfer Protocol) defines how messages are formatted and transmitted between client and server.</li>
+                    <li>HTTPS (Secure HTTP) adds encryption for privacy and security.</li>
+                </ul><br>
+            <li><b>DNS (Domain Name System)</b></li>
+                <ul>
+                    <li>Computers identify each other using IP addresses (like 142.250.185.206).</li>
+                    <li>DNS translates easy-to-remember domain names (www.google.com) into IP addresses, so users don't need to memorize numbers.</li>
+                </ul><br>
+        </ol>
+
+        <img src="assets/img/intertnet-works.jpg" style="margin-left:200px" width="600"  height="500" border="2"><br><br>
+        <a href="#main">Main Page</a><br><hr>
+
+<!----------------------------------------------Third Topic------------------------------------------------------------->
+
+        <section id="services"><h2>3.Main Services on the Internet</h2></section>
+        <table border="1" style="margin-left:50px">
+            <tr>
+                <th>Services</th>
+                <th>Use</th>
+            </tr>
+            <tr>
+                <td align="center">WWW (World Wide Web)</td>
+                <td align="center">Browsing websites, online info</td>
+            </tr>
+            <tr>
+                <td align="center">Email</td>
+                <td align="center">Sending/receiving messages instantly</td>
+            </tr>
+            <tr>
+                <td align="center">FTP (File Transfer Protocol)</td>
+                <td align="center">Uploading & downloading files</td>
+            </tr>
+            <tr>
+                <td align="center">VoIP (Voice over IP)</td>
+                <td align="center">Internet calling (WhatsApp, Skype)</td>
+            </tr>
+            <tr>
+                <td align="center">Cloud Services</td>
+                <td align="center">Store & share files (Google Drive, iCloud)</td>
+            </tr>
+            <tr>
+                <td align="center">Streaming</td>
+                <td align="center">Watch movies, music, live shows</td>
+            </tr>
+            <tr>
+                <td align="center">Social Media</td>
+                <td align="center">Connect & share with people (Facebook, Instagram)</td>
+            </tr>
+            <tr>
+                <td align="center">E-commerce</td>
+                <td align="center">Online shopping, banking, payments</td>
+            </tr>
+        </table>
+        <br>
+        <img src="assets/img/services.jpg" style="margin-left:200px" width="600" height="500" border="2"><br><br>
+        <br>
+        <a href="#main">Main Page</a><br><hr>
+
+        <!----------------------------------------------Fourth Topic------------------------------------------------------------->
+
+        <section id="daily-life"><h2>4.How the Internet is used in daily life.</h2></section>
+        <ul>
+            <li><b>Communication :</b> Chat apps, emails, video calls.</li>
+            <li><b>Education :</b> Online courses, eBooks, research.</li>
+            <li><b>Entertainment :</b> YouTube, Netflix, online gaming.</li>
+            <li><b>Work :</b> Remote jobs, virtual collaboration tools.</li>
+            <li><b>Banking & Shopping :</b> Online transactions, digital wallets.</li>
+            <li><b>Social Interaction :</b> Facebook, Instagram, WhatsApp.</li>
+        </ul><br>
+        <img src="assets/img/usage.jpg" style="margin-left:200px" width="300" height="200"><br><br>
+        <a href="#main">Main Page</a><br><hr>
+
+        <!----------------------------------------------Fifth Topic------------------------------------------------------------->
+
+        <section id="web-Browsers"><h2>5.Role of Web Browsers</h2></section>
+        <p>A web browser is a software application that allows users to access, retrieve, 
+            and display content from the Internet, primarily websites. Examples include Google 
+            Chrome, Mozilla Firefox, Microsoft Edge, and Safari.
+        </p>
+        <h4>Key Roles : </h4>
+        <ol>
+            <li>Accessing Web Pages</li>
+            <ul>
+                <li>Browsers send requests to web servers using HTTP/HTTPS protocols and display 
+                    the response on your screen.</li>
+                <li>Example: Typing www.google.com → Browser requests Google's server → Shows the homepage.</li><br>
+            </ul>
+            <li>Rendering Content</li>
+            <ul>
+                <li>Browsers interpret HTML, CSS, and JavaScript to display text, images, videos, links, and 
+                    interactive elements correctly.</li><br>
+            </ul>
+            <li>Navigation Tools</li>
+            <ul>
+                <li>Provide address bar, back/forward buttons, bookmarks, and tabs for easy navigation.</li><br>
+            </ul>
+            <li>Security</li>
+            <ul>
+                <li>Warn about unsafe websites, block pop-ups, manage HTTPS encryption, and store passwords securely.</li><br>
+            </ul>
+            <li>Extensions and Plugins</li>
+            <ul>
+                <li>Enhance functionality with add-ons like ad-blockers, translators, or developer tools.</li><br>
+            </ul>
+            <li>Data Management</li>
+            <ul>
+                <li>Store cookies, cache, and browsing history to improve speed and user experience.</li> <br>
+            </ul>
+        </ol>
+        <img src="assets/img/web browsers.jpg" style="margin-left:200px" width="600" height="400" border="2"><br><br>
+        <a href="#main">Main Page</a><br><hr>
+
+        <!----------------------------------------------Sixth Topic------------------------------------------------------------->
+
+        <section id="DNS"><h2>6.What is DNS and why it is important?</h2></section>
+
+        <h5>DNS stands for Domain Name System</h3>
+        <p>It is like the phonebook of the internet. Instead of remembering long strings of numbers (IP addresses like 142.250.190.14), 
+            DNS lets us use easy-to-remember names (like www.google.com).</p>
+
+        <h4>How DNS works?</h4>
+        <ol>
+            <li>When you type a website name (e.g., www.example.com), your computer asks the DNS server for its IP address.</li>
+            <li>The DNS server looks it up and returns the IP address (e.g., 93.184.216.34).</li>
+            <li>Your browser then connects to that IP to load the website.</li>
+        </ol>
+        <h4>Why DNS is important?</h4>
+        <ul>
+            <li><b>User-friendly : </b>Lets people use names instead of hard-to-remember IP numbers.</li>
+            <li><b>Scalability : </b>Supports billions of devices and websites worldwide.</li>
+            <li><b>Flexibility : </b>If a website's IP changes, DNS can update it without affecting users.</li>
+            <li><b>Efficiency : </b>Caching in DNS makes browsing faster.</li>
+            <li><b>Security : </b>DNS helps protect against certain cyber attacks with systems like DNSSEC.</li>
+        </ul><br>
+        <img src="assets/img/DNS.jpg" style="margin-left:200px" width="600" height="400" border="2"><br><br>
+        <a href="#main">Main Page</a><br><hr>
+
+<!----------------------------------------------Seventh Topic------------------------------------------------------------->
+
+       <section id="html-tags"><h2>7.HTML Tag Reference</h2></section> 
+
+        <div class="tag-box">
+            <b>1. Purpose: Bold text : Makes text bold without adding importance.</b><br>
+            <b> <span class="tag-name">&lt;b&gt;</span></b><br>
+            Example: <code>&lt;b&gt;Hello&lt;/b&gt;</code><br>
+            Output: <b>Hello</b>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>2. Purpose: Important text : Shows text as strong/important (semantically meaningful).</b><br>
+            <b><span class="tag-name">&lt;strong&gt;</span></b><br>
+            Example: <code>&lt;strong&gt;Warning&lt;/strong&gt;</code><br>
+            Output: <strong>Warning</strong>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>3. Purpose: Italic text : Displays text in italics, usually for styling or mood change.</b><br>
+            <b><span class="tag-name">&lt;i&gt;</span></b><br>
+            Example: <code>&lt;i&gt;Italic&lt;/i&gt;</code><br>
+            Output: <i>Italic</i>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>4. Purpose: Emphasized text : Adds emphasis to text, usually displayed in italics.</b><br>
+            <b><span class="tag-name">&lt;em&gt;</span></b><br>
+            Example: <code>&lt;em&gt;Emphasized&lt;/em&gt;</code><br>
+            Output: <em>Emphasized</em>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>5.Purpose: Underlined text : Underlines text for visual styling.</b><br>
+            <b><span class="tag-name">&lt;u&gt;</span></b><br>
+            Example: <code>&lt;u&gt;Underline&lt;/u&gt;</code><br>
+            Output: <u>Underline</u>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>6.Purpose: Paragraph : Defines a paragraph block of text.</b><br>
+            <b><span class="tag-name">&lt;p&gt;</span></b><br>
+            Example: <code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code><br>
+            Output: <p>This is a paragraph.</p>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>7. Purpose: Heading 1 : Largest heading, used for main titles.</b><br>
+            <b><span class="tag-name">&lt;h1&gt;</span></b><br>
+            Example: <code>&lt;h1&gt;Main Title&lt;/h1&gt;</code><br>
+            Output: <h1>Main Title</h1>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>8. Purpose: Heading 2 : Second-level heading, used for sub-titles.</b><br>
+            <b><span class="tag-name">&lt;h2&gt;</span></b><br>
+            Example: <code>&lt;h2&gt;Sub Title&lt;/h2&gt;</code><br>
+            Output: <h2>Sub Title</h2>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>9. Purpose: Line break : Inserts a single line break inside text.</b><br>
+            <b><span class="tag-name">&lt;br&gt;</span></b><br>
+            Example: <code>Hello&lt;br&gt;World</code><br>
+            Output: Hello<br>World
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>10. Purpose: Horizontal line : Draws a horizontal line, often as a section divider.</b><br>
+            <b><span class="tag-name">&lt;hr&gt;</span><br></b>
+            Example: <code>Line above&lt;hr&gt;Line below</code><br>
+            Output: Line above<hr>Line below
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>11. Purpose: Small text : Displays text in smaller font, often for notes.</b><br>
+            <b><span class="tag-name">&lt;small&gt;</span></b><br>
+            Example: <code>&lt;small&gt;Note&lt;/small&gt;</code><br>
+            Output: <small>Note</small>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>12. Purpose: Highlighted text : Highlights text with a yellow background by default.</b><br> 
+            <b><span class="tag-name">&lt;mark&gt;</span></b><br>
+            Example: <code>&lt;mark&gt;Important&lt;/mark&gt;</code><br>
+            Output: <mark>Important</mark>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>13. Purpose: Strikethrough text : Shows text as deleted with a line through it.</b><br>
+            <b><span class="tag-name">&lt;del&gt;</span></b><br>
+            Example: <code>&lt;del&gt;Old Price&lt;/del&gt;</code><br>
+            Output: <del>Old Price</del>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>14. Purpose: Superscript text : Raises text above the baseline (like exponents).</b><br>
+            <b><span class="tag-name">&lt;sup&gt;</span></b><br>
+            Example: <code>X&lt;sup&gt;2&lt;/sup&gt;</code><br>
+            Output: X<sup>2</sup>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>15. Purpose: Subscript text : Lowers text below the baseline (like chemical formulas).</b><br>
+            <b><span class="tag-name">&lt;sub&gt;</span></b><br>
+            Example: <code>H&lt;sub&gt;2&lt;/sub&gt;O</code><br>
+            Output: H<sub>2</sub>O
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>16. Purpose: Quotation : Displays short inline quotes with quotation marks.</b><br>
+            <b><span class="tag-name">&lt;q&gt;</span></b><br>
+            Example: <code>&lt;q&gt;Hello&lt;/q&gt;</code><br>
+            Output: <q>Hello</q>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>17. Purpose: Blockquote (long quotation) : Defines a long quoted section, usually indented.</b><br>
+            <b><span class="tag-name">&lt;blockquote&gt;</span></b><br>
+            Example: <code>&lt;blockquote&gt;Quoted text&lt;/blockquote&gt;</code><br>
+            Output: <blockquote>Quoted text</blockquote>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>18. Purpose: Abbreviation with tooltip : Defines abbreviations with a tooltip on hover.</b><br>
+            <b><span class="tag-name">&lt;abbr&gt;</span></b><br>
+            Example: <code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code><br>
+            Output: <abbr title="HyperText Markup Language">HTML</abbr>
+        </div><br><br>
+        
+        <div class="tag-box">
+            <b>19. Purpose: Address text : Defines contact or address information.</b><br>
+            <b><span class="tag-name">&lt;address&gt;</span></b><br>
+            Example: <code>&lt;address&gt;123 Main St, City&lt;/address&gt;</code><br>
+            Output: <address>123 Main St, City</address>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>20. Purpose: Citation : Defines the title of a work or reference.</b><br>
+            <b><span class="tag-name">&lt;cite&gt;</span></b><br>
+            Example: <code>&lt;cite&gt;Hamlet&lt;/cite&gt;</code><br>
+            Output: <cite>Hamlet</cite>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>21. Purpose: Inline code : Displays computer code in monospace font.</b><br>
+            <b><span class="tag-name">&lt;code&gt;</span></b><br>
+            Example: <code>&lt;code&gt;print("Hello")&lt;/code&gt;</code><br>
+            Output: <code>print("Hello")</code>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>22. Purpose: Preformatted text : Preserves spaces and line breaks.</b><br>
+            <b><span class="tag-name">&lt;pre&gt;</span></b><br>
+            Example: <code>&lt;pre&gt;Line 1<br>   Line 2&lt;/pre&gt;</code><br>
+            Output: <pre>
+            Line 1
+            Line 2
+            </pre>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>23. Purpose: Keyboard input : Represents keyboard keys.</b><br>
+            <b><span class="tag-name">&lt;kbd&gt;</span></b><br>
+            Example: <code>&lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;C&lt;/kbd&gt;</code><br>
+            Output: <kbd>Ctrl</kbd>+<kbd>C</kbd>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>24. Purpose: Sample output : Represents program output.</b><br>
+            <b><span class="tag-name">&lt;samp&gt;</span></b><br>
+            Example: <code>&lt;samp&gt;Error 404&lt;/samp&gt;</code><br>
+            Output: <samp>Error 404</samp>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>25. Purpose: Variable : Defines a variable in math or programming.</b><br>
+            <b><span class="tag-name">&lt;var&gt;</span></b><br>
+            Example: <code>&lt;var&gt;x&lt;/var&gt; = 10</code><br>
+            Output: <var>x</var> = 10
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>26. Purpose: Hyperlink : Creates clickable links.</b><br>
+            <b><span class="tag-name">&lt;a&gt;</span></b><br>
+            Example: <code>&lt;a href="https://example.com"&gt;Visit&lt;/a&gt;</code><br>
+            Output: <a href="https://example.com">Visit</a>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>27. Purpose: Navigation section : Groups navigation links.</b><br>
+            <b><span class="tag-name">&lt;nav&gt;</span></b><br>
+            Example: <code>&lt;nav&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/nav&gt;</code><br>
+            Output: <nav><a href="#">Home</a> | <a href="#">About</a></nav>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>28. Purpose: Image : Embeds an image.</b><br>
+            <b><span class="tag-name">&lt;img&gt;</span></b><br>
+            Example: <code>&lt;img src="https://via.placeholder.com/50" alt="Sample"&gt;</code><br>
+            Output: <img src="https://via.placeholder.com/50" alt="Sample">
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>29. Purpose: Figure : Groups media with caption.</b><br>
+            <b><span class="tag-name">&lt;figure&gt;</span></b><br>
+            Example: <code>&lt;figure&gt;&lt;img src="https://via.placeholder.com/50"&gt;&lt;figcaption&gt;Caption&lt;/figcaption&gt;&lt;/figure&gt;</code><br>
+            Output: <figure><img src="https://via.placeholder.com/50"><figcaption>Caption</figcaption></figure>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>30. Purpose: Audio player : Embeds audio content.</b><br>
+            <b><span class="tag-name">&lt;audio&gt;</span></b><br>
+            Example: <code>&lt;audio controls&gt;&lt;source src="song.mp3"&gt;&lt;/audio&gt;</code><br>
+            Output: <audio controls><source src="assets/audio/internet.mp3" type="audio/mpeg"></audio>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>31. Purpose: Video player : Embeds video content.</b><br>
+            <b><span class="tag-name">&lt;video&gt;</span></b><br>
+            Example: <code>&lt;video controls width="150"&gt;&lt;source src="movie.mp4"&gt;&lt;/video&gt;</code><br>
+            Output: <video controls width="150"><source src="assets/video/internet.mp4" type="video/mp4"></video>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>32. Purpose: Iframe : Embeds another webpage.</b><br>
+            <b><span class="tag-name">&lt;iframe&gt;</span></b><br>
+            Example: <code>&lt;iframe src="https://example.com" width="200" height="100"&gt;&lt;/iframe&gt;</code><br>
+            Output: <iframe src="https://example.com" width="200" height="100"></iframe>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>33. Purpose: Unordered list : Creates a bulleted list.</b><br>
+            <b><span class="tag-name">&lt;ul&gt;</span></b><br>
+            Example: <code>&lt;ul&gt;&lt;li&gt;Apple&lt;/li&gt;&lt;/ul&gt;</code><br>
+            Output: <ul><li>Apple</li><li>Banana</li></ul>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>34. Purpose: Ordered list : Creates a numbered list.</b><br>
+            <b><span class="tag-name">&lt;ol&gt;</span></b><br>
+            Example: <code>&lt;ol&gt;&lt;li&gt;First&lt;/li&gt;&lt;/ol&gt;</code><br>
+            Output: <ol><li>First</li><li>Second</li></ol>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>35. Purpose: List item : Represents an item in a list.</b><br>
+            <b><span class="tag-name">&lt;li&gt;</span></b><br>
+            Example: <code>&lt;li&gt;Milk&lt;/li&gt;</code><br>
+            Output: <li>Milk</li>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>36. Purpose: Description list : Groups terms and descriptions.</b><br>
+            <b><span class="tag-name">&lt;dl&gt;</span></b><br>
+            Example: <code>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup&lt;/dd&gt;&lt;/dl&gt;</code><br>
+            Output: <dl><dt>HTML</dt><dd>Markup</dd></dl>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>37. Purpose: Term in description list : Represents a term.</b><br>
+            <b><span class="tag-name">&lt;dt&gt;</span></b><br>
+            Example: <code>&lt;dt&gt;CSS&lt;/dt&gt;</code><br>
+            Output: <dt>CSS</dt>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>38. Purpose: Description in list : Defines description of a term.</b><br>
+            <b><span class="tag-name">&lt;dd&gt;</span></b><br>
+            Example: <code>&lt;dd&gt;Styling&lt;/dd&gt;</code><br>
+            Output: <dd>Styling</dd>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>39. Purpose: Table : Defines a table.</b><br>
+            <b><span class="tag-name">&lt;table&gt;</span></b><br>
+            Example: <code>&lt;table border="1"&gt;&lt;tr&gt;&lt;td&gt;Cell&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code><br>
+            Output: <table border="1"><tr><td>Cell</td></tr></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>40. Purpose: Table row : Represents a row in a table.</b><br>
+            <b><span class="tag-name">&lt;tr&gt;</span></b><br>
+            Example: <code>&lt;tr&gt;&lt;td&gt;Row 1&lt;/td&gt;&lt;/tr&gt;</code><br>
+            Output: <table border="1"><tr><td>Row 1</td></tr></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>41. Purpose: Table header cell : Defines a header cell.</b><br>
+            <b><span class="tag-name">&lt;th&gt;</span></b><br>
+            Example: <code>&lt;th&gt;Name&lt;/th&gt;</code><br>
+            Output: <table border="1"><tr><th>Name</th></tr></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>42. Purpose: Table data cell : Defines a standard cell.</b><br>
+            <b><span class="tag-name">&lt;td&gt;</span></b><br>
+            Example: <code>&lt;td&gt;John&lt;/td&gt;</code><br>
+            Output: <table border="1"><tr><td>John</td></tr></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>43. Purpose: Table caption : Adds a title to a table.</b><br>
+            <b><span class="tag-name">&lt;caption&gt;</span></b><br>
+            Example: <code>&lt;table border="1"&gt;&lt;caption&gt;Student List&lt;/caption&gt;&lt;/table&gt;</code><br>
+            Output: <table border="1"><caption>Student List</caption></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>44. Purpose: Table head group : Groups header rows in a table.</b><br>
+            <b><span class="tag-name">&lt;thead&gt;</span></b><br>
+            Example: <code>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</code><br>
+            Output: <table border="1"><thead><tr><th>Name</th></tr></thead></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>45. Purpose: Table body group : Groups main rows.</b><br>
+            <b><span class="tag-name">&lt;tbody&gt;</span></b><br>
+            Example: <code>&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Alice&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</code><br>
+            Output: <table border="1"><tbody><tr><td>Alice</td></tr></tbody></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>46. Purpose: Table footer group : Groups footer rows.</b><br>
+            <b><span class="tag-name">&lt;tfoot&gt;</span></b><br>
+            Example: <code>&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;</code><br>
+            Output: <table border="1"><tfoot><tr><td>Total</td></tr></tfoot></table>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>47. Purpose: Division : Defines a generic block container.</b><br>
+            <b><span class="tag-name">&lt;div&gt;</span></b><br>
+            Example: <code>&lt;div&gt;Content&lt;/div&gt;</code><br>
+            Output: <div>Content</div>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>48. Purpose: Span : Defines inline text container.</b><br>
+            <b><span class="tag-name">&lt;span&gt;</span></b><br>
+            Example: <code>&lt;span style="color:red"&gt;Red Text&lt;/span&gt;</code><br>
+            Output: <span style="color:red">Red Text</span>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>49. Purpose: Delete : Strikethrough text.</b><br>
+            <b><span class="tag-name">&lt;del&gt;</span></b><br>
+            Example: <code>&lt;del&gt;Deleted One&lt;/del&gt;</code><br>
+            Output: <del>Deleted</del>
+        </div><br>
+
+        <div class="tag-box">
+            <b>50. Purpose: Input : Defines an input field.</b><br>
+            <b><span class="tag-name">&lt;input&gt;</span></b><br>
+            Example: <code>&lt;input type="text" placeholder="Name"&gt;</code><br>
+            Output: <input type="text" placeholder="Name">
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>51. Purpose: Textarea : Defines a multi-line text input.</b><br>
+            <b><span class="tag-name">&lt;textarea&gt;</span></b><br>
+            Example: <code>&lt;textarea rows="2" cols="20"&gt;&lt;/textarea&gt;</code><br>
+            Output: <textarea rows="2" cols="20"></textarea>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>52. Purpose: Button : Creates a clickable button.</b><br>
+            <b><span class="tag-name">&lt;button&gt;</span></b><br>
+            Example: <code>&lt;button&gt;Click Me&lt;/button&gt;</code><br>
+            Output: <button>Click Me</button>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>53. Purpose: Select : Creates a dropdown list.</b><br>
+            <b><span class="tag-name">&lt;select&gt;</span></b><br>
+            Example: <code>&lt;select&gt;&lt;option&gt;Option 1&lt;/option&gt;&lt;/select&gt;</code><br>
+            Output: <select><option>Option 1</option></select>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>54. Purpose: Option : Defines an item in a dropdown list.</b><br>
+            <b><span class="tag-name">&lt;option&gt;</span></b><br>
+            Example: <code>&lt;option&gt;Option 2&lt;/option&gt;</code><br>
+            Output: <select><option>Option 2</option></select>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>55. Purpose: Label : Defines a label for an input element.</b><br>
+            <b><span class="tag-name">&lt;label&gt;</span></b><br>
+            Example: <code>&lt;label&gt;Name:&lt;/label&gt;&lt;input type="text"&gt;</code><br>
+            Output: <label>Name:</label><input type="text">
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>56. Purpose: Fieldset : Groups related form elements.</b><br>
+            <b><span class="tag-name">&lt;fieldset&gt;</span></b><br>
+            Example: <code>&lt;fieldset&gt;&lt;legend&gt;Info&lt;/legend&gt;&lt;/fieldset&gt;</code><br>
+            Output: <fieldset><legend>Info</legend></fieldset>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>57. Purpose: Legend : Provides a caption for a fieldset.</b><br>
+            <b><span class="tag-name">&lt;legend&gt;</span></b><br>
+            Example: <code>&lt;legend&gt;Personal Info&lt;/legend&gt;</code><br>
+            Output: <fieldset><legend>Personal Info</legend></fieldset>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>58. Purpose: Insert : Inserted text.</b><br>
+            <b><span class="tag-name">&lt;ins&gt;</span></b><br>
+            Example: <code>&lt;ins&gt;Inserted&lt;/ins&gt;</code><br>
+            Output: <ins>Inserted</ins>
+        </div><br>
+
+
+        <div class="tag-box">
+            <b>59. Purpose: Bdi : Isolate text direction.</b><br>
+            <b><span class="tag-name">&lt;bdi&gt;</span></b><br>
+            Example: <code>&lt;bdi&gt;ABC&lt;/bdi&gt;</code><br>
+            Output: <bdi>ABC</bdi>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>60. Purpose: Style : Defines internal CSS styles.</b><br>
+            <b><span class="tag-name">&lt;style&gt;</span></b><br>
+            Example: <code>&lt;style&gt;p{color:red;}&lt;/style&gt;</code><br>
+            Output: <p style="color:red;">This is red</p>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>61. Purpose: Bdo : Override text direction.</b><br>
+            <b><span class="tag-name">&lt;bdo&gt;</span></b><br>
+            Example: <code>&lt;bdo dir="rtl"&gt;Text&lt;/bdo&gt;</code><br>
+            Output: <bdo dir="rtl">Text</bdo>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>62. Purpose: Center : Centers content horizontally.This is deprecated in HTML5, but it still works in most browsers.</b><br>
+            <b><span class="tag-name">&lt;center&gt;</span></b><br>
+            Example: <code>&lt;center&gt;This text is centered&lt;/center&gt;</code><br>
+            Output: <center>This text is centered</center>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>63. Purpose: Header : Defines introductory content or navigation.</b><br>
+            <b><span class="tag-name">&lt;header&gt;</span></b><br>
+            Example: <code>&lt;header&gt;&lt;h1&gt;Site Title&lt;/h1&gt;&lt;/header&gt;</code><br>
+            Output: <header><h1>Site Title</h1></header>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>64. Purpose: Footer : Defines footer content.</b><br>
+            <b><span class="tag-name">&lt;footer&gt;</span></b><br>
+            Example: <code>&lt;footer&gt;© 2025&lt;/footer&gt;</code><br>
+            Output: <footer>© 2025</footer>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>65. Purpose: Section : Groups related content.</b><br>
+            <b><span class="tag-name">&lt;section&gt;</span></b><br>
+            Example: <code>&lt;section&gt;&lt;p&gt;Content&lt;/p&gt;&lt;/section&gt;</code><br>
+            Output: <section><p>Content</p></section>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>66. Purpose: Article : Defines self-contained content.</b><br>
+            <b><span class="tag-name">&lt;article&gt;</span></b><br>
+            Example: <code>&lt;article&gt;&lt;p&gt;Blog Post&lt;/p&gt;&lt;/article&gt;</code><br>
+            Output: <article><p>Blog Post</p></article>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>67. Purpose: Aside : Defines content aside from main content.</b><br>
+            <b><span class="tag-name">&lt;aside&gt;</span></b><br>
+            Example: <code>&lt;aside&gt;&lt;p&gt;Sidebar&lt;/p&gt;&lt;/aside&gt;</code><br>
+            Output: <aside><p>Sidebar</p></aside>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>68. Purpose: Main : Specifies main content of the document.</b><br>
+            <b><span class="tag-name">&lt;main&gt;</span></b><br>
+            Example: <code>&lt;main&gt;&lt;p&gt;Main Content&lt;/p&gt;&lt;/main&gt;</code><br>
+            Output: <main><p>Main Content</p></main>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>69. Purpose: Details : Creates a collapsible content block.</b><br>
+            <b><span class="tag-name">&lt;details&gt;</span></b><br>
+            Example: <code>&lt;details&gt;&lt;summary&gt;More&lt;/summary&gt;Hidden text&lt;/details&gt;</code><br>
+            Output: <details><summary>More</summary>Hidden text</details>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>70. Purpose: Summary : Defines a visible heading for details element.</b><br>
+            <b><span class="tag-name">&lt;summary&gt;</span></b><br>
+            Example: <code>&lt;details&gt;&lt;summary&gt;Click&lt;/summary&gt;Info&lt;/details&gt;</code><br>
+            Output: <details><summary>Click</summary>Info</details>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>71. Purpose: Dialog : Defines a dialog box or modal.</b><br>
+            <b><span class="tag-name">&lt;dialog&gt;</span></b><br>
+            Example: <code>&lt;dialog open&gt;Hello&lt;/dialog&gt;</code><br>
+            Output: <dialog open>Hello</dialog>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>72. Purpose: Time : Represents a specific time or date.</b><br>
+            <b><span class="tag-name">&lt;time&gt;</span></b><br>
+            Example: <code>&lt;time datetime="2025-09-24"&gt;24 Sep 2025&lt;/time&gt;</code><br>
+            Output: <time datetime="2025-09-24">24 Sep 2025</time>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>73. Purpose: Progress : Displays progress of a task.</b><br>
+            <b><span class="tag-name">&lt;progress&gt;</span></b><br>
+            Example: <code>&lt;progress value="50" max="100"&gt;&lt;/progress&gt;</code><br>
+            Output: <progress value="50" max="100"></progress>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>74. Purpose: Meter : Represents a scalar measurement.</b><br>
+            <b><span class="tag-name">&lt;meter&gt;</span></b><br>
+            Example: <code>&lt;meter value="0.6"&gt;&lt;/meter&gt;</code><br>
+            Output: <meter value="0.6"></meter>
+        </div><br><br>
+
+        <div class="tag-box">
+            <b>75. Purpose: Embed : Embeds external content (like PDF).</b><br>
+            <b><span class="tag-name">&lt;embed&gt;</span></b><br>
+            Example: <code>&lt;embed src="sample.pdf" width="100" height="50"&gt;</code><br>
+            Output: <embed src="" width="100" height="50">
+        </div><br><br>
+        <a href="#main">Main Page</a><br>
+
+        <footer>
+            <p> PR25119103 Create by Nethmi Asinsala</p>
+        </footer>
+        
+    </body>
+
+</html>
